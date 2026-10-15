@@ -7,7 +7,7 @@ export const projects: Project[] = [
     description:
       "projects.slotlyfy.description",
     tags: ["Java", "Spring Boot", "Spring Security", "JWT", "MySQL", "Swagger/OpenAPI", "Docker"],
-    demo: "",
+    demo: "https://bookit-gamma-three.vercel.app",
     code: "https://github.com/dannijl88/bookit",
     featured: true,
   },
