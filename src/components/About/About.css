@@ -19,7 +19,10 @@
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-3);
+  margin: 0;
+  padding: 0;
   padding-top: var(--space-7);
+  list-style: none;
 }
 
 .about__skill {
