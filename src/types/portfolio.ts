@@ -13,7 +13,10 @@ export interface Project {
 }
 
 export interface ContactLink {
-  label: string;
+  labelKey: string;
   href: string;
-  icon: "mail" | "linkedin" | "github";
+  icon: "mail" | "linkedin" | "github" | "whatsapp" | "calendar";
+  primary?: boolean;
+  external?: boolean;
+  rel?: string;
 }

@@ -1,4 +1,4 @@
-.contact{
+.contact {
   margin-bottom: 50px;
 }
 
@@ -34,13 +34,26 @@
   color: var(--color-text);
   background: var(--color-surface);
   font-weight: var(--font-weight-medium);
-  transition: border-color 160ms ease, color 160ms ease;
+  transition: border-color 160ms ease, color 160ms ease, background 160ms ease;
 }
 
 .contact__link:hover,
 .contact__link:focus-visible {
   color: var(--color-accent);
   border-color: var(--color-accent);
+}
+
+.contact__link--primary {
+  color: var(--color-background);
+  border-color: var(--color-accent);
+  background: var(--color-accent);
+}
+
+.contact__link--primary:hover,
+.contact__link--primary:focus-visible {
+  color: var(--color-background);
+  border-color: var(--color-text);
+  background: var(--color-text);
 }
 
 .contact__icon {

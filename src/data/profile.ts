@@ -1,27 +1,35 @@
 import type { ContactLink, NavItem } from "../types/portfolio";
 import {
-  ReactOriginal,
-  TypescriptOriginal,
-  JavascriptOriginal,
-  VitejsOriginal,
-  ReactOriginal as ReactRouterOriginal,
-  JavaOriginal,
-  SpringOriginal,
-  MysqlOriginal,
-  GitOriginal,
-  GithubOriginal,
-  DockerOriginal,
-  VitestOriginal,
-  TailwindcssOriginal,
-  JetbrainsOriginal,
-  HibernateOriginal,
-  JunitOriginal,
-} from 'devicons-react'
+  EMAIL,
+  GITHUB_URL,
+  LINKEDIN_URL,
+} from "./site";
+// Importamos cada icono por su ruta para evitar que el barrel de devicons-react
+// arrastre todo el catálogo de iconos al bundle.
+import ReactOriginal from "devicons-react/lib/icons/ReactOriginal";
+import ReactrouterOriginal from "devicons-react/lib/icons/ReactrouterOriginal";
+import TypescriptOriginal from "devicons-react/lib/icons/TypescriptOriginal";
+import JavascriptOriginal from "devicons-react/lib/icons/JavascriptOriginal";
+import VitejsOriginal from "devicons-react/lib/icons/VitejsOriginal";
+import TailwindcssOriginal from "devicons-react/lib/icons/TailwindcssOriginal";
+import JavaOriginal from "devicons-react/lib/icons/JavaOriginal";
+import SpringOriginal from "devicons-react/lib/icons/SpringOriginal";
+import MysqlOriginal from "devicons-react/lib/icons/MysqlOriginal";
+import HibernateOriginal from "devicons-react/lib/icons/HibernateOriginal";
+import GitOriginal from "devicons-react/lib/icons/GitOriginal";
+import GithubOriginal from "devicons-react/lib/icons/GithubOriginal";
+import DockerOriginal from "devicons-react/lib/icons/DockerOriginal";
+import VitestOriginal from "devicons-react/lib/icons/VitestOriginal";
+import JetbrainsOriginal from "devicons-react/lib/icons/JetbrainsOriginal";
+import JunitOriginal from "devicons-react/lib/icons/JunitOriginal";
+import type { ComponentType, SVGProps } from "react";
 
 export const navItems: NavItem[] = [
-  { label: "nav.sobremi", target: "sobre-mi" },
+  { label: "nav.servicios", target: "servicios" },
   { label: "nav.proyectos", target: "proyectos" },
   { label: "nav.stack", target: "stack" },
+  { label: "nav.proceso", target: "proceso" },
+  { label: "nav.sobremi", target: "sobre-mi" },
   { label: "nav.contacto", target: "contacto" },
 ];
 
@@ -32,14 +40,16 @@ export const skills: string[] = [
   "JWT",
   "Hibernate",
   "REST API",
+  "PostgreSQL",
   "MySQL",
+  "WordPress",
   "Swagger/OpenAPI",
   "Docker",
   "JUnit",
   "Mockito",
   "Git",
   "React",
-  "TypeScript"
+  "TypeScript",
 ];
 
 export const stack = [
@@ -52,7 +62,7 @@ export const stack = [
       { name: "Vite", icon: "vite" },
       { name: "React Router", icon: "reactrouter" },
       { name: "Tailwind", icon: "tailwind" },
-    ]
+    ],
   },
   {
     category: "Backend",
@@ -61,7 +71,7 @@ export const stack = [
       { name: "Spring Boot", icon: "spring" },
       { name: "MySQL", icon: "mysql" },
       { name: "Hibernate", icon: "hibernate" },
-    ]
+    ],
   },
   {
     category: "Testing",
@@ -69,7 +79,7 @@ export const stack = [
       { name: "Vitest", icon: "vitest" },
       { name: "Jest", icon: "jest" },
       { name: "Junit", icon: "junit" },
-    ]
+    ],
   },
   {
     category: "Herramientas",
@@ -77,16 +87,19 @@ export const stack = [
       { name: "Git", icon: "git" },
       { name: "GitHub", icon: "github", invert: true },
       { name: "Docker", icon: "docker" },
-    ]
-  }
-]
+    ],
+  },
+];
 
-export const iconMap: Record<string, React.ComponentType<{ size?: number }>> = {
+export const iconMap: Record<
+  string,
+  ComponentType<SVGProps<SVGElement> & { size?: number | string }>
+> = {
   react: ReactOriginal,
   typescript: TypescriptOriginal,
   javascript: JavascriptOriginal,
   vite: VitejsOriginal,
-  reactrouter: ReactRouterOriginal,
+  reactrouter: ReactrouterOriginal,
   java: JavaOriginal,
   spring: SpringOriginal,
   mysql: MysqlOriginal,
@@ -97,23 +110,28 @@ export const iconMap: Record<string, React.ComponentType<{ size?: number }>> = {
   tailwind: TailwindcssOriginal,
   jest: JetbrainsOriginal,
   hibernate: HibernateOriginal,
-  junit: JunitOriginal
-}
+  junit: JunitOriginal,
+};
 
 export const contactLinks: ContactLink[] = [
   {
-    label: "Email",
-    href: "mailto:dannijl88web@gmail.com",
+    labelKey: "contact.links.email",
+    href: `mailto:${EMAIL}`,
     icon: "mail",
+    primary: true,
   },
   {
-    label: "LinkedIn",
-    href: "https://linkedin.com/in/danieljuanlician",
+    labelKey: "contact.links.linkedin",
+    href: LINKEDIN_URL,
     icon: "linkedin",
+    external: true,
+    rel: "me noopener noreferrer",
   },
   {
-    label: "GitHub",
-    href: "https://github.com/dannijl88",
+    labelKey: "contact.links.github",
+    href: GITHUB_URL,
     icon: "github",
+    external: true,
+    rel: "me noopener noreferrer",
   },
 ];
