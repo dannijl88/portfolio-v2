@@ -1,29 +1,35 @@
-import { useTranslation } from 'react-i18next';
-import './LanguageSwitch.css';
+import { useTranslation } from "react-i18next";
+import "./LanguageSwitch.css";
 
 export function LanguageSwitch() {
-  const { i18n } = useTranslation();
-  const currentLang = i18n.language.slice(0, 2); // 'es' o 'en'
+  const { i18n, t } = useTranslation();
+  const currentLang = i18n.language.slice(0, 2) === "en" ? "en" : "es";
 
   const toggleLanguage = () => {
-    const nextLang = currentLang === 'es' ? 'en' : 'es';
+    const nextLang = currentLang === "es" ? "en" : "es";
     i18n.changeLanguage(nextLang);
   };
 
   return (
-    <button 
-      onClick={toggleLanguage} 
+    <button
+      type="button"
+      onClick={toggleLanguage}
       className="lang-switch-container"
-      aria-label={`Cambiar idioma. Actual: ${currentLang.toUpperCase()}`}
+      aria-label={`ESEN. ${t("language.switchLabel", {
+        language: t(`language.${currentLang}`),
+      })}`}
     >
-      {/* Esta es la capsula blanca que se desliza por detrás */}
-      <span className={`lang-switch-slider ${currentLang}`} />
-      
-      {/* Las etiquetas de texto por encima del slider */}
-      <span className={`lang-switch-text ${currentLang === 'es' ? 'active' : ''}`}>
+      <span className={`lang-switch-slider ${currentLang}`} aria-hidden="true" />
+      <span
+        className={`lang-switch-text ${currentLang === "es" ? "active" : ""}`}
+        aria-hidden="true"
+      >
         ES
       </span>
-      <span className={`lang-switch-text ${currentLang === 'en' ? 'active' : ''}`}>
+      <span
+        className={`lang-switch-text ${currentLang === "en" ? "active" : ""}`}
+        aria-hidden="true"
+      >
         EN
       </span>
     </button>

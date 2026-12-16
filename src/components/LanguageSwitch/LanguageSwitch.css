@@ -48,7 +48,7 @@
   font-size: 0.75rem;
   font-weight: 700;
   z-index: 1; /* IMPORTANTE: Asegura que el texto esté sobre el slider */
-  color: #737373; /* Gris apagado para el inactivo */
+  color: var(--color-muted); /* Gris apagado para el inactivo, con contraste suficiente */
   transition: color 0.3s ease;
   user-select: none;
 }

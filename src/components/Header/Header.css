@@ -6,12 +6,15 @@
   width: 100%;
   border-bottom: 1px solid var(--color-border);
   background: rgba(10, 10, 10, 0.92);
+  backdrop-filter: blur(8px);
 }
 
 .header__nav {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: var(--space-4);
   width: min(100%, var(--container-width));
   height: var(--header-height);
   margin: 0 auto;
@@ -19,6 +22,7 @@
 }
 
 .header__logo {
+  flex-shrink: 0;
   color: var(--color-text);
   font-size: 1.4rem;
   font-weight: var(--font-weight-medium);
@@ -28,8 +32,9 @@
 .header__links {
   display: flex;
   align-items: center;
-  gap: var(--space-5);
-  font-size: 1.2rem;
+  gap: var(--space-4);
+  min-width: 0;
+  font-size: 0.9375rem;
 }
 
 .header__link {
@@ -38,6 +43,7 @@
   background: transparent;
   cursor: pointer;
   font-weight: var(--font-weight-regular);
+  white-space: nowrap;
   transition: color 160ms ease;
 }
 
@@ -46,33 +52,53 @@
   color: var(--color-text);
 }
 
-@media (max-width: 720px) {
+@media (max-width: 900px) {
   .header__nav {
     padding: 0 var(--space-4);
   }
 
   .header__links {
     gap: var(--space-3);
+    font-size: 0.8125rem;
   }
+}
 
-  .header__link {
-    font-size: 0.875rem;
+@media (max-width: 720px) {
+  .header__logo {
+    font-size: 1.15rem;
   }
 }
 
 @media (max-width: 520px) {
   .header__nav {
-    align-items: flex-start;
+    align-items: stretch;
     height: auto;
     min-height: var(--header-height);
-    padding-block: var(--space-3);
+    padding-block: var(--space-2);
     flex-direction: column;
-    gap: var(--space-2);
+    gap: var(--space-1);
   }
 
   .header__links {
     width: 100%;
-    justify-content: space-between;
-    gap: var(--space-2);
+    justify-content: flex-start;
+    gap: var(--space-4);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .header__links::-webkit-scrollbar {
+    display: none;
+  }
+
+  .header__link {
+    padding: var(--space-1) 0;
+    font-size: 0.875rem;
+  }
+
+  .header__links .lang-switch-container {
+    position: absolute;
+    top: var(--space-2);
+    right: var(--space-4);
   }
 }
