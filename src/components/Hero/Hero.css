@@ -1,4 +1,4 @@
-.hero {
+.hero.section {
   display: flex;
   align-items: center;
   min-height: 100vh;
@@ -28,11 +28,11 @@
 }
 
 .hero__title {
-  max-width: 860px;
+  max-width: 920px;
   margin: 0;
-  font-size: clamp(3rem, 8vw, 7rem);
+  font-size: clamp(2.25rem, 5.5vw, 4.75rem);
   font-weight: var(--font-weight-medium);
-  line-height: 0.95;
+  line-height: 0.98;
   letter-spacing: 0;
 }
 
@@ -79,11 +79,33 @@
   border-color: var(--color-text);
 }
 
+.hero__socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-top: var(--space-5);
+}
+
+.hero__social-link {
+  color: var(--color-muted);
+  font-size: 0.875rem;
+  font-weight: var(--font-weight-medium);
+  text-decoration: underline;
+  text-decoration-color: var(--color-border);
+  text-underline-offset: 0.25em;
+  transition: color 160ms ease, text-decoration-color 160ms ease;
+}
+
+.hero__social-link:hover,
+.hero__social-link:focus-visible {
+  color: var(--color-text);
+  text-decoration-color: var(--color-accent);
+}
+
 @media (max-width: 520px) {
-  .hero {
+  .hero.section {
     min-height: auto;
-    padding-top: calc(var(--header-height) + var(--space-9));
-    margin-top: 50px;
+    padding-top: calc(var(--header-height) + var(--space-7));
   }
 
   .hero__actions {
