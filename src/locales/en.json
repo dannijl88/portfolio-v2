@@ -1,36 +1,129 @@
 {
+  "meta": {
+    "title": "Daniel Juan | Websites, apps and automations for businesses",
+    "description": "Fullstack web developer based in Crevillente (Alicante), Spain. I build custom websites, management apps and automations for small businesses."
+  },
+  "nav": {
+    "ariaLabel": "Main navigation",
+    "servicios": "Services",
+    "proyectos": "Projects",
+    "stack": "Stack",
+    "proceso": "How I work",
+    "sobremi": "About me",
+    "contacto": "Contact"
+  },
+  "language": {
+    "switchLabel": "Change language. Current language: {{language}}",
+    "es": "Spanish",
+    "en": "English"
+  },
   "hero": {
-    "status": "Open to work",
-    "title": "Backend Developer",
-        "description": "Backend Developer with training in Web Application Development (DAW). I build robust REST APIs with Java and Spring Boot, with experience in JWT authentication, data persistence, and clean architecture. Projects deployed to production.",
+    "status": "Available for work",
+    "title": "Custom websites, management apps and automations",
+    "description": "I'm Daniel Juan, a fullstack web developer. I build websites, management applications and automations to help small businesses work better. I'm based in Crevillente (Alicante) and work remotely and with local businesses.",
     "actions": {
-      "projects": "View projects",
+      "slotlyfy": "See Slotlyfy",
+      "contact": "Let's talk"
+    },
+    "social": {
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
       "cv": "Download CV"
     }
   },
-  "about": {
-    "title": "About me",
-    "subtitle": "I build robust APIs and backend systems, from the database to the business logic.",
-        "description": "I build complete REST APIs with Java and Spring Boot: authentication and authorization with Spring Security (JWT), persistence with JPA/Hibernate, and testing with JUnit and Mockito. I also know React and TypeScript, which lets me understand how the API gets consumed end to end.",
-    "meta": "Crevillente (Alicante) · Available for remote, on-site and hybrid work"
+  "services": {
+    "title": "Services",
+    "heading": "Websites, apps and automations for your business",
+    "description": "Three ways to help your business run better, plus maintenance for what you already have up and running.",
+    "items": {
+      "webs": {
+        "title": "Custom websites",
+        "problem": "Your current website doesn't explain what you offer clearly, or it loads too slowly.",
+        "examples": {
+          "one": "Clear, fast websites to present your services and make it easy for people to contact you.",
+          "two": "With React or WordPress, whichever fits your business best.",
+          "three": "Several years of freelance experience working with WordPress."
+        }
+      },
+      "management": {
+        "title": "Custom management apps",
+        "problem": "You track bookings, registrations or tasks in spreadsheets and things slip through the cracks.",
+        "examples": {
+          "one": "Appointment bookings and schedule management.",
+          "two": "Registrations and admin panels so you can see everything in one place.",
+          "three": "Task tracking, with a Java and Spring Boot backend and a React frontend."
+        }
+      },
+      "automation": {
+        "title": "Automations",
+        "problem": "You spend time every day copying data or doing tasks that could run on their own.",
+        "examples": {
+          "one": "Automatic email notifications.",
+          "two": "Forms that send information where it needs to go.",
+          "three": "Connecting tools to organise data and reduce manual work."
+        }
+      },
+      "maintenance": {
+        "title": "Maintenance and improvements",
+        "problem": "You have a website or app that works, but it needs changes or fixes.",
+        "examples": {
+          "one": "Bug fixes and content updates.",
+          "two": "Small performance and usability improvements.",
+          "three": "Evolving the application as your business needs change."
+        }
+      }
+    }
   },
   "projects": {
     "title": "Projects",
     "description": "Recent work",
+    "techLabel": "Technologies used in {{name}}",
+    "featured": {
+      "badge": "Featured case study",
+      "problemTitle": "The problem",
+      "solutionTitle": "The solution",
+      "featuresTitle": "What it does",
+      "restTitle": "Other projects"
+    },
+    "links": {
+      "demo": "Live demo",
+      "backend": "Backend",
+      "code": "Code"
+    },
     "slotlyfy": {
-      "description": "Multi-business SaaS booking platform (Booksy-style). Full REST API with JWT authentication, roles and real ownership, pagination, caching, transactional email notifications and OpenAPI/Swagger documentation."
+      "problem": "Service businesses such as hair salons have to manage appointments, staff and schedules, and existing platforms are expensive for them.",
+      "solution": "Slotlyfy is a multi-business booking platform: each business gets its own public page and dashboard to organise services, staff, schedules and appointments.",
+      "features": {
+        "auth": "Sign-up and login with JWT and roles: customer, business owner and administrator.",
+        "ownership": "Each owner only manages their own business: services, staff, schedules and appointments.",
+        "availability": "Free-slot calculation based on each staff member's schedule and the service duration.",
+        "blocks": "Time blocks and manual appointment creation by the owner.",
+        "guest": "Guest bookings without needing to create an account.",
+        "publicPage": "Public page for each business with its own slug and QR code.",
+        "emails": "Booking confirmation emails.",
+        "performance": "Pagination and caching so lists respond quickly.",
+        "docs": "API documentation with Swagger/OpenAPI and request rate limiting.",
+        "migrations": "Database migrations with Flyway.",
+        "pwa": "PWA designed to be used on mobile."
+      },
+      "deploy": "Deployed on Render (backend), Neon (PostgreSQL database) and Vercel (frontend).",
+      "demoNotice": "The demo uses free servers; the first load can take up to a minute.",
+      "metricsTitle": "Metrics",
+      "metricsTodo": "TODO: add real project metrics here once available.",
+      "testimonialTitle": "Testimonial",
+      "testimonialTodo": "TODO: add a real testimonial from a business here once available."
     },
     "devrecipes": {
       "description": "Full recipe management platform with JWT authentication. Users can register, log in, publish recipes and explore others'. Backend with Spring Boot, Spring Security, JPA/Hibernate and MySQL. Frontend with React and TypeScript. Deployed on Vercel and Railway."
     },
     "devmovies": {
-      "description": "Full stack movie platform. Backend with Spring Boot exposing own REST endpoints that act as intermediary between the frontend and the TMDB API. Frontend in React and TypeScript. Displays popular, top-rated, now playing, upcoming movies and search by title."
+      "description": "Full stack movie platform. Backend with Spring Boot exposing its own REST endpoints that act as an intermediary between the frontend and the TMDB API. Frontend in React and TypeScript. Displays popular, top-rated, now playing and upcoming movies, plus search by title."
     },
     "tiendamusica": {
       "description": "REST API for managing artists and albums, with a bidirectional Artist–Album relationship. Stack: Spring Boot, Spring Data JPA/Hibernate, MySQL, Bean Validation, global exception handling. Unit testing (Mockito) and integration testing (MockMvc). Dockerized with Docker Compose (app + MySQL)."
     },
     "gestorbiblioteca": {
-      "description": "REST API for managing authors, books and loans, with its own business rule: a book cannot be loaned if it's already on loan. Uses DTOs and mappers to separate the persistence layer from the API response. Unit testing with Mockito. Dockerized with Docker Compose (MySQL healthcheck)."
+      "description": "REST API for managing authors, books and loans, with its own business rule: a book that is already on loan cannot be loaned again. Uses DTOs and mappers to separate the persistence layer from the API response. Unit testing with Mockito. Dockerized with Docker Compose (MySQL healthcheck)."
     },
     "spaceexplorer": {
       "description": "Space exploration app consuming real NASA APIs (APOD, EPIC, NeoWs, Image Library). Custom hooks for data logic, loading and error handling. Unit tests for hooks with fetch mocking."
@@ -43,22 +136,51 @@
     },
     "medicinachina": {
       "description": "Version developed in React and Tailwind of a project previously built in WordPress. The goal was to migrate the structure to a more flexible and modern environment, improving performance and customization."
-    },
-    "code": "Code"
+    }
   },
   "stack": {
     "title": "Stack",
     "description": "Tools I build with."
   },
+  "process": {
+    "eyebrow": "How I work",
+    "heading": "A simple process, from the first chat to delivery",
+    "steps": {
+      "one": {
+        "title": "We talk and I get to know your business.",
+        "text": "You tell me what you do, what's holding you back and what you'd like to improve."
+      },
+      "two": {
+        "title": "A clear proposal of what will be done and how long it will take.",
+        "text": "I explain what I'm going to do, what it includes and how long I estimate it will take, without jargon."
+      },
+      "three": {
+        "title": "Development with intermediate deliveries so you can see progress.",
+        "text": "You can try and comment on what's there at each stage so we can fix things early."
+      },
+      "four": {
+        "title": "Delivery, basic training and ongoing support.",
+        "text": "I leave everything up and running and show you how to use it. After that I remain available for questions and improvements."
+      }
+    }
+  },
+  "about": {
+    "title": "About me",
+    "subtitle": "Fullstack web developer in Crevillente (Alicante)",
+    "description": "I'm Daniel Juan, a web developer from Crevillente (Alicante). I hold a Higher Degree in Web Application Development (DAW), did my internships at Iberlux and Girona Studio, and have spent several years working as a freelancer with WordPress. I'm now focused on building complete applications with Spring Boot and React.",
+    "meta": "Crevillente (Alicante) · I work remotely and with local businesses",
+    "skillsLabel": "Skills"
+  },
   "contact": {
     "title": "Contact",
-    "description": "Let's talk?",
-    "text": "Do you have a project or vacancy where my stack fits? Drop me a line and let's talk."
-  },
-  "nav": {
-    "sobremi": "About me",
-    "proyectos": "Projects",
-    "stack": "Stack",
-    "contacto": "Contact"
+    "heading": "Shall we talk?",
+    "text": "Do you run a business and need a website, a management app or help automating a task? Or are you looking for a junior developer for your team? Drop me a line and I'll be happy to reply.",
+    "links": {
+      "email": "Email me",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "whatsapp": "WhatsApp",
+      "calendly": "Book a call"
+    }
   }
 }

@@ -1,24 +1,117 @@
 {
+  "meta": {
+    "title": "Daniel Juan | Webs, apps y automatizaciones para negocios",
+    "description": "Desarrollador web fullstack en Crevillente (Alicante). Creo webs, apps de gestión y automatizaciones a medida para pequeños negocios."
+  },
+  "nav": {
+    "ariaLabel": "Navegación principal",
+    "servicios": "Servicios",
+    "proyectos": "Proyectos",
+    "stack": "Stack",
+    "proceso": "Cómo trabajo",
+    "sobremi": "Sobre mí",
+    "contacto": "Contacto"
+  },
+  "language": {
+    "switchLabel": "Cambiar idioma. Idioma actual: {{language}}",
+    "es": "español",
+    "en": "inglés"
+  },
   "hero": {
     "status": "Disponible para trabajar",
-    "title": "Backend Developer",
-        "description": "Desarrollador Backend con formación en DAW. Construyo APIs REST robustas con Java y Spring Boot, con experiencia en autenticación JWT, persistencia de datos y arquitectura limpia. Proyectos desplegados en producción.",
+    "title": "Webs, apps de gestión y automatizaciones a medida",
+    "description": "Soy Daniel Juan, desarrollador web fullstack. Creo webs, aplicaciones de gestión y automatizaciones para que los pequeños negocios trabajen mejor. Estoy en Crevillente (Alicante) y trabajo en remoto y con negocios de la zona.",
     "actions": {
-      "projects": "Ver proyectos",
+      "slotlyfy": "Ver Slotlyfy",
+      "contact": "Hablemos"
+    },
+    "social": {
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
       "cv": "Descargar CV"
     }
   },
-  "about": {
-    "title": "Sobre mí",
-    "subtitle": "Desarrollo APIs y sistemas backend robustos, de la base de datos a la lógica de negocio.",
-        "description": "Construyo APIs REST completas con Java y Spring Boot: autenticación y autorización con Spring Security (JWT), persistencia con JPA/Hibernate, y testing con JUnit y Mockito. Conozco también React y TypeScript, lo que me permite entender el consumo de la API de principio a fin.",
-    "meta": "Crevillente (Alicante) · Disponible para trabajo remoto, presencial e híbrido"
+  "services": {
+    "title": "Servicios",
+    "heading": "Webs, apps y automatizaciones para tu negocio",
+    "description": "Tres formas de ayudarte a que tu negocio funcione mejor y, además, mantenimiento de lo que ya tienes en marcha.",
+    "items": {
+      "webs": {
+        "title": "Webs a medida",
+        "problem": "Tu web actual no explica bien lo que ofreces o carga demasiado lenta.",
+        "examples": {
+          "one": "Webs claras y rápidas para presentar tus servicios y facilitar el contacto.",
+          "two": "Con React o con WordPress, según lo que mejor encaje con tu negocio.",
+          "three": "Varios años de experiencia freelance trabajando con WordPress."
+        }
+      },
+      "management": {
+        "title": "Apps de gestión a medida",
+        "problem": "Llevas reservas, inscripciones o tareas con hojas de cálculo y se te escapan cosas.",
+        "examples": {
+          "one": "Reservas de citas y gestión de horarios.",
+          "two": "Inscripciones y paneles de administración para verlo todo claro.",
+          "three": "Control de tareas, con backend en Java y Spring Boot y frontend en React."
+        }
+      },
+      "automation": {
+        "title": "Automatizaciones",
+        "problem": "Pierdes tiempo cada día copiando datos o haciendo tareas que se podrían hacer solas.",
+        "examples": {
+          "one": "Avisos automáticos por email.",
+          "two": "Formularios que envían la información a donde corresponde.",
+          "three": "Conectar herramientas para ordenar datos y reducir trabajo manual."
+        }
+      },
+      "maintenance": {
+        "title": "Mantenimiento y mejoras",
+        "problem": "Tienes una web o una app que funciona, pero necesita cambios o correcciones.",
+        "examples": {
+          "one": "Corrección de errores y ajustes de contenido.",
+          "two": "Pequeñas mejoras de rendimiento y usabilidad.",
+          "three": "Evolución de la aplicación según cambian las necesidades de tu negocio."
+        }
+      }
+    }
   },
   "projects": {
     "title": "Proyectos",
     "description": "Trabajo reciente",
+    "techLabel": "Tecnologías de {{name}}",
+    "featured": {
+      "badge": "Caso destacado",
+      "problemTitle": "El problema",
+      "solutionTitle": "La solución",
+      "featuresTitle": "Qué hace",
+      "restTitle": "Otros proyectos"
+    },
+    "links": {
+      "demo": "Ver demo",
+      "backend": "Backend",
+      "code": "Código"
+    },
     "slotlyfy": {
-      "description": "Plataforma SaaS de reservas multi-negocio (tipo Booksy). API REST completa con autenticación JWT, roles y ownership real, paginación, caché, envío de emails transaccionales y documentación OpenAPI/Swagger."
+      "problem": "Los negocios de servicios, como las peluquerías, tienen que gestionar citas, empleados y horarios, y las plataformas existentes les resultan caras.",
+      "solution": "Slotlyfy es una plataforma de reservas multi-negocio: cada negocio tiene su página pública y su panel para organizar servicios, empleados, horarios y citas.",
+      "features": {
+        "auth": "Registro e inicio de sesión con JWT y roles: cliente, dueño de negocio y administrador.",
+        "ownership": "Cada dueño gestiona solo su negocio: servicios, empleados, horarios y citas.",
+        "availability": "Cálculo de huecos libres según los horarios de cada empleado y la duración del servicio.",
+        "blocks": "Bloqueos de horas y creación manual de citas por parte del dueño.",
+        "guest": "Reservas con datos de invitado, sin necesidad de crear cuenta.",
+        "publicPage": "Página pública de cada negocio con su propio slug y código QR.",
+        "emails": "Emails de confirmación de las reservas.",
+        "performance": "Paginación y caché para que las listas respondan rápido.",
+        "docs": "Documentación de la API con Swagger/OpenAPI y límite de peticiones.",
+        "migrations": "Migraciones de base de datos con Flyway.",
+        "pwa": "Aplicación PWA pensada para usarla desde el móvil."
+      },
+      "deploy": "Desplegado en Render (backend), Neon (base de datos PostgreSQL) y Vercel (frontend).",
+      "demoNotice": "La demo usa servidores gratuitos; la primera carga puede tardar hasta un minuto.",
+      "metricsTitle": "Métricas",
+      "metricsTodo": "TODO: añadir aquí las métricas reales del proyecto cuando existan.",
+      "testimonialTitle": "Testimonio",
+      "testimonialTodo": "TODO: añadir aquí un testimonio real de un negocio cuando exista."
     },
     "devrecipes": {
       "description": "Plataforma completa de gestión de recetas con autenticación JWT. Los usuarios pueden registrarse, iniciar sesión, publicar recetas y explorar las de otros. Backend con Spring Boot, Spring Security, JPA/Hibernate y MySQL. Frontend con React y TypeScript. Desplegada en Vercel y Railway."
@@ -43,22 +136,51 @@
     },
     "medicinachina": {
       "description": "Versión desarrollada en React y Tailwind de un proyecto previamente hecho en WordPress. El objetivo fue trasladar la estructura a un entorno más flexible y moderno, mejorando rendimiento y personalización."
-    },
-    "code": "Código"
+    }
   },
   "stack": {
     "title": "Stack",
     "description": "Herramientas con las que construyo."
   },
+  "process": {
+    "eyebrow": "Cómo trabajo",
+    "heading": "Un proceso sencillo, de la primera charla a la entrega",
+    "steps": {
+      "one": {
+        "title": "Hablamos y entiendo tu negocio.",
+        "text": "Me cuentas qué haces, qué te cuesta sacar adelante y qué te gustaría mejorar."
+      },
+      "two": {
+        "title": "Propuesta clara de qué se hace y en cuánto tiempo.",
+        "text": "Te explico qué voy a hacer, qué incluye y cuánto tiempo estimo, sin tecnicismos."
+      },
+      "three": {
+        "title": "Desarrollo con entregas intermedias para que veas el avance.",
+        "text": "Puedes probar y comentar lo que hay hasta ese momento para corregir pronto."
+      },
+      "four": {
+        "title": "Entrega, formación básica y soporte posterior.",
+        "text": "Te dejo todo funcionando y te enseño a usarlo. Después sigo disponible para dudas y mejoras."
+      }
+    }
+  },
+  "about": {
+    "title": "Sobre mí",
+    "subtitle": "Desarrollador web fullstack en Crevillente (Alicante)",
+    "description": "Soy Daniel Juan, desarrollador web de Crevillente (Alicante). Tengo el Grado Superior en Desarrollo de Aplicaciones Web (DAW), hice prácticas en Iberlux y Girona Studio y llevo varios años trabajando como freelance con WordPress. Ahora estoy centrado en construir aplicaciones completas con Spring Boot y React.",
+    "meta": "Crevillente (Alicante) · Trabajo en remoto y con negocios de la zona",
+    "skillsLabel": "Habilidades"
+  },
   "contact": {
     "title": "Contacto",
-    "description": "¿Hablamos?",
-    "text": "¿Tienes un proyecto o vacante donde encaje mi stack? Escríbeme y hablamos."
-  },
-  "nav": {
-    "sobremi": "Sobre mí",
-    "proyectos": "Proyectos",
-    "stack": "Stack",
-    "contacto": "Contacto"
+    "heading": "¿Hablamos?",
+    "text": "¿Tienes un negocio y quieres una web, una app de gestión o automatizar alguna tarea? ¿O buscas un desarrollador junior para tu equipo? Escríbeme y te respondo encantado.",
+    "links": {
+      "email": "Escríbeme por email",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "whatsapp": "WhatsApp",
+      "calendly": "Reservar una llamada"
+    }
   }
 }
