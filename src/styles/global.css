@@ -65,6 +65,29 @@ button {
   border: 0;
 }
 
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: fixed;
+  top: var(--space-3);
+  left: var(--space-3);
+  z-index: 100;
+  padding: var(--space-2) var(--space-4);
+  border-radius: 4px;
+  color: var(--color-background);
+  background: var(--color-accent);
+  font-weight: var(--font-weight-medium);
+  transform: translateY(-200%);
+  transition: transform 160ms ease;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
 main {
   position: relative;
   z-index: 1;
@@ -111,5 +134,24 @@ main {
 
   .section {
     padding: var(--space-8) var(--space-4);
+  }
+}
+
+@media (max-width: 520px) {
+  :root {
+    --header-height: 84px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
   }
 }
