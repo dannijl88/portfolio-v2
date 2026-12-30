@@ -3,6 +3,7 @@ import {
   EMAIL,
   GITHUB_URL,
   LINKEDIN_URL,
+  WHATSAPP_URL,
 } from "./site";
 // Importamos cada icono por su ruta para evitar que el barrel de devicons-react
 // arrastre todo el catálogo de iconos al bundle.
@@ -103,7 +104,13 @@ export const contactLinks: ContactLink[] = [
     labelKey: "contact.links.email",
     href: `mailto:${EMAIL}`,
     icon: "mail",
-    primary: true,
+  },
+  {
+    labelKey: "contact.links.whatsapp",
+    href: WHATSAPP_URL,
+    icon: "whatsapp",
+    external: true,
+    rel: "noopener noreferrer",
   },
   {
     labelKey: "contact.links.linkedin",

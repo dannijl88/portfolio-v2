@@ -3,26 +3,13 @@ import { contactLinks } from "../../data/profile";
 import {
   CALENDLY_URL,
   SHOW_CALENDLY,
-  SHOW_WHATSAPP,
-  WHATSAPP_URL,
 } from "../../data/site";
 import type { ContactLink, PageKey } from "../../types/portfolio";
 import "./Contact.css";
 
 // Enlaces opcionales ocultos tras constantes (ver src/data/site.ts).
-// TODO: Cuando existan WHATSAPP_URL y CALENDLY_URL reales, activar sus constantes.
+// TODO: Cuando exista CALENDLY_URL real, activar su constante.
 const extraContactLinks: ContactLink[] = [
-  ...(SHOW_WHATSAPP && WHATSAPP_URL
-    ? [
-        {
-          labelKey: "contact.links.whatsapp",
-          href: WHATSAPP_URL,
-          icon: "whatsapp" as const,
-          external: true,
-          rel: "noopener noreferrer",
-        },
-      ]
-    : []),
   ...(SHOW_CALENDLY && CALENDLY_URL
     ? [
         {
@@ -86,7 +73,14 @@ function ContactIcon({ icon }: { icon: ContactLink["icon"] }) {
 
 export function Contact({ page }: { page: PageKey }) {
   const { t } = useTranslation();
-  const links = [...contactLinks, ...extraContactLinks];
+  // Canal principal: WhatsApp para negocios, email para empresas que contratan.
+  const primaryKey =
+    page === "home" ? "contact.links.whatsapp" : "contact.links.email";
+  const allLinks = [...contactLinks, ...extraContactLinks];
+  const links = [
+    ...allLinks.filter((link) => link.labelKey === primaryKey),
+    ...allLinks.filter((link) => link.labelKey !== primaryKey),
+  ];
 
   return (
     <section
@@ -102,7 +96,7 @@ export function Contact({ page }: { page: PageKey }) {
         <p className="contact__text">{t(`${page}.contact.text`)}</p>
         <div className="contact__links">
           {links.map((link) => {
-            const className = link.primary
+            const className = link.labelKey === primaryKey
               ? "contact__link contact__link--primary"
               : "contact__link";
             return (

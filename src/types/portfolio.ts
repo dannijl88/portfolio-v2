@@ -18,7 +18,6 @@ export interface ContactLink {
   labelKey: string;
   href: string;
   icon: "mail" | "linkedin" | "github" | "whatsapp" | "calendar";
-  primary?: boolean;
   external?: boolean;
   rel?: string;
 }

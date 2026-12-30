@@ -9,10 +9,9 @@ export const GITHUB_URL = "https://github.com/dannijl88";
 export const LINKEDIN_URL = "https://linkedin.com/in/danieljuanlician";
 export const CV_URL = "/CV_Daniel_Juan_Lician_Backend.pdf";
 
-// TODO: Rellenar con la URL real cuando exista y cambiar la constante a true.
-// El enlace se renderizará automáticamente en la sección de contacto.
-export const SHOW_WHATSAPP = false;
-export const WHATSAPP_URL = "";
+export const WHATSAPP_URL = `https://wa.me/34657985021?text=${encodeURIComponent(
+  "Hola, Daniel. Te escribo desde tu web.",
+)}`;
 
 // TODO: Rellenar con la URL real cuando exista y cambiar la constante a true.
 export const SHOW_CALENDLY = false;

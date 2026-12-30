@@ -37,5 +37,5 @@ cargan en el cliente después de la hidratación y se desactivan con `prefers-re
 
 ## TODOs pendientes de datos reales
 
-- `src/data/site.ts`: `SHOW_WHATSAPP`, `WHATSAPP_URL`, `SHOW_CALENDLY`, `CALENDLY_URL` (ocultos).
+- `src/data/site.ts`: `SHOW_CALENDLY`, `CALENDLY_URL` (oculto).
 - `src/data/serviceAreas.ts` y `docs/paginas-servicio-por-zona.md`: páginas de servicio por zona.
