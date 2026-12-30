@@ -1,8 +1,17 @@
-import "./Hero.css";
+import type { ReactNode } from "react";
 import { useTranslation } from "react-i18next";
-import { CV_URL, GITHUB_URL, LINKEDIN_URL } from "../../data/site";
+import type { PageKey } from "../../types/portfolio";
+import "./Hero.css";
 
-export function Hero() {
+interface HeroProps {
+  page: PageKey;
+  /** Botones principales. */
+  children: ReactNode;
+  /** Enlace discreto hacia la página del otro público. */
+  note: ReactNode;
+}
+
+export function Hero({ page, children, note }: HeroProps) {
   const { t } = useTranslation();
 
   return (
@@ -10,46 +19,14 @@ export function Hero() {
       <div className="hero__inner section__inner">
         <div className="hero__status">
           <span className="hero__status-dot" aria-hidden="true" />
-          {t("hero.status")}
+          {t(`${page}.hero.status`)}
         </div>
         <h1 className="hero__title" id="hero-title">
-          {t("hero.title")}
+          {t(`${page}.hero.title`)}
         </h1>
-        <p className="hero__description">{t("hero.description")}</p>
-        <div className="hero__actions">
-          <a className="hero__button hero__button--primary" href="#slotlyfy">
-            {t("hero.actions.slotlyfy")}
-          </a>
-          <a className="hero__button hero__button--secondary" href="#contacto">
-            {t("hero.actions.contact")}
-          </a>
-        </div>
-        <div className="hero__socials">
-          <a
-            className="hero__social-link"
-            href={GITHUB_URL}
-            target="_blank"
-            rel="me noopener noreferrer"
-          >
-            {t("hero.social.github")}
-          </a>
-          <a
-            className="hero__social-link"
-            href={LINKEDIN_URL}
-            target="_blank"
-            rel="me noopener noreferrer"
-          >
-            {t("hero.social.linkedin")}
-          </a>
-          <a
-            className="hero__social-link"
-            href={CV_URL}
-            target="_blank"
-            download
-          >
-            {t("hero.social.cv")}
-          </a>
-        </div>
+        <p className="hero__description">{t(`${page}.hero.description`)}</p>
+        <div className="hero__actions">{children}</div>
+        <p className="hero__note">{note}</p>
       </div>
     </section>
   );

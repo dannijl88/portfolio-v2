@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { setLanguage } from "../../i18n";
 import "./LanguageSwitch.css";
 
 export function LanguageSwitch() {
@@ -6,8 +7,7 @@ export function LanguageSwitch() {
   const currentLang = i18n.language.slice(0, 2) === "en" ? "en" : "es";
 
   const toggleLanguage = () => {
-    const nextLang = currentLang === "es" ? "en" : "es";
-    i18n.changeLanguage(nextLang);
+    setLanguage(currentLang === "es" ? "en" : "es");
   };
 
   return (
@@ -15,9 +15,9 @@ export function LanguageSwitch() {
       type="button"
       onClick={toggleLanguage}
       className="lang-switch-container"
-      aria-label={`ESEN. ${t("language.switchLabel", {
+      aria-label={t("language.switchLabel", {
         language: t(`language.${currentLang}`),
-      })}`}
+      })}
     >
       <span className={`lang-switch-slider ${currentLang}`} aria-hidden="true" />
       <span

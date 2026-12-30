@@ -1,7 +1,9 @@
-// Datos de contacto y enlaces canónicos del portfolio.
-// El dominio de producción es https://danijuan.dev.
+import type { PageKey } from "../types/portfolio";
 
-export const SITE_URL = "https://danijuan.dev";
+// Datos de contacto y enlaces canónicos del portfolio.
+// danijuan.dev redirige a www.danijuan.dev, que es la URL canónica.
+
+export const SITE_URL = "https://www.danijuan.dev";
 export const EMAIL = "dannijl88web@gmail.com";
 export const GITHUB_URL = "https://github.com/dannijl88";
 export const LINKEDIN_URL = "https://linkedin.com/in/danieljuanlician";
@@ -16,6 +18,9 @@ export const WHATSAPP_URL = "";
 export const SHOW_CALENDLY = false;
 export const CALENDLY_URL = "";
 
-// TODO: Cambiar a true solo cuando haya métricas y un testimonio real de un negocio.
-// No se muestra nada mientras sea false (ver Projects.tsx y las traducciones).
-export const SHOW_TESTIMONIALS = false;
+// Página para empresas que contratan; la portada ("/") es para clientes.
+export const PROFILE_PATH = "/perfil";
+
+export function getPageKey(pathname: string): PageKey {
+  return pathname.replace(/\/$/, "") === PROFILE_PATH ? "profile" : "home";
+}

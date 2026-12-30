@@ -16,7 +16,7 @@ export function Footer() {
             target="_blank"
             rel="me noopener noreferrer"
           >
-            {t("hero.social.github")}
+            GitHub
           </a>
           <a
             className="footer__link"
@@ -24,13 +24,12 @@ export function Footer() {
             target="_blank"
             rel="me noopener noreferrer"
           >
-            {t("hero.social.linkedin")}
+            LinkedIn
           </a>
-          <a className="footer__link" href={CV_URL} target="_blank" download>
-            CV
+          <a className="footer__link" href={CV_URL} download>
+            {t("common.cv")}
           </a>
         </div>
-        <span className="footer__year">2026</span>
       </div>
     </footer>
   );

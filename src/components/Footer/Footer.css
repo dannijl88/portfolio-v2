@@ -36,7 +36,3 @@
 .footer__link:focus-visible {
   color: var(--color-text);
 }
-
-.footer__year {
-  color: var(--color-text);
-}

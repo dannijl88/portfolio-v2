@@ -17,7 +17,9 @@ export function Stack() {
         <div className="stack__categories">
           {stack.map((category) => (
             <div className="stack__category" key={category.category}>
-              <p className="stack__category-title">{category.category}</p>
+              <p className="stack__category-title">
+                {t(`stack.categories.${category.category}`)}
+              </p>
               <ul className="stack__list">
                 {category.items.map((item) => {
                   const Icon = iconMap[item.icon];

@@ -6,7 +6,7 @@ import {
   SHOW_WHATSAPP,
   WHATSAPP_URL,
 } from "../../data/site";
-import type { ContactLink } from "../../types/portfolio";
+import type { ContactLink, PageKey } from "../../types/portfolio";
 import "./Contact.css";
 
 // Enlaces opcionales ocultos tras constantes (ver src/data/site.ts).
@@ -84,7 +84,7 @@ function ContactIcon({ icon }: { icon: ContactLink["icon"] }) {
   );
 }
 
-export function Contact() {
+export function Contact({ page }: { page: PageKey }) {
   const { t } = useTranslation();
   const links = [...contactLinks, ...extraContactLinks];
 
@@ -97,9 +97,9 @@ export function Contact() {
       <div className="contact__inner section__inner">
         <p className="section__eyebrow">{t("contact.title")}</p>
         <h2 className="contact__title section__title" id="contact-title">
-          {t("contact.heading")}
+          {t(`${page}.contact.heading`)}
         </h2>
-        <p className="contact__text">{t("contact.text")}</p>
+        <p className="contact__text">{t(`${page}.contact.text`)}</p>
         <div className="contact__links">
           {links.map((link) => {
             const className = link.primary

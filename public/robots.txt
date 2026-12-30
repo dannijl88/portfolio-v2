@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://danijuan.dev/sitemap.xml
+Sitemap: https://www.danijuan.dev/sitemap.xml

@@ -1,48 +1,70 @@
 {
-  "meta": {
-    "title": "Daniel Juan | Websites, apps and automations for businesses",
-    "description": "Fullstack web developer based in Crevillente (Alicante), Spain. I build custom websites, management apps and automations for small businesses."
+  "common": {
+    "skipLink": "Skip to main content",
+    "cv": "Download CV"
   },
   "nav": {
     "ariaLabel": "Main navigation",
     "servicios": "Services",
-    "proyectos": "Projects",
-    "stack": "Stack",
-    "proceso": "How I work",
-    "sobremi": "About me",
-    "contacto": "Contact"
+    "proyecto": "Slotlyfy",
+    "contacto": "Contact",
+    "perfil": "Profile"
   },
   "language": {
     "switchLabel": "Change language. Current language: {{language}}",
     "es": "Spanish",
     "en": "English"
   },
-  "hero": {
-    "status": "Available for work",
-    "title": "Custom websites, management apps and automations",
-    "description": "I'm Daniel Juan, a fullstack web developer. I build websites, management applications and automations to help small businesses work better. I'm based in Crevillente (Alicante) and work remotely and with local businesses.",
-    "actions": {
-      "slotlyfy": "See Slotlyfy",
-      "contact": "Let's talk"
+  "home": {
+    "meta": {
+      "title": "Daniel Juan | Websites, apps and automations for businesses",
+      "description": "Custom websites, management apps and automations for small businesses. Developer based in Crevillente (Alicante), Spain, working remotely and locally."
     },
-    "social": {
-      "github": "GitHub",
-      "linkedin": "LinkedIn",
-      "cv": "Download CV"
+    "hero": {
+      "status": "Available for new projects",
+      "title": "Custom websites and apps for your business",
+      "description": "I'm Daniel Juan, a developer based in Crevillente (Alicante), Spain. I help you move on from paper and spreadsheets: bookings, registrations, customers and tasks in a tool built around the way you work.",
+      "actions": {
+        "contact": "Tell me about your project",
+        "project": "See a real project"
+      },
+      "note": "Looking for a developer for your team?",
+      "noteLink": "See my professional profile"
+    },
+    "contact": {
+      "heading": "Tell me what you need",
+      "text": "Tell me in a couple of lines what your business does and what you'd like to improve. I'll tell you whether I can help and how I'd do it."
+    }
+  },
+  "profile": {
+    "meta": {
+      "title": "Daniel Juan | Java, Spring Boot and React developer",
+      "description": "Professional profile of Daniel Juan Lician, junior fullstack developer specialised in Java and Spring Boot. Projects, code, experience and CV."
+    },
+    "hero": {
+      "status": "Open to job offers",
+      "title": "Junior fullstack developer specialised in Java and Spring Boot",
+      "description": "I build REST APIs with Spring Security, JPA and tests, and the frontends that use them with React and TypeScript. I hold a Higher Degree in Web Application Development, with company internships and deployed projects of my own. Remote, on-site or hybrid from Crevillente (Alicante), Spain.",
+      "note": "Do you run a business that needs a website or an app?",
+      "noteLink": "See my services"
+    },
+    "contact": {
+      "heading": "Would I fit your team?",
+      "text": "Send me the details of the role and let's talk."
     }
   },
   "services": {
     "title": "Services",
     "heading": "Websites, apps and automations for your business",
-    "description": "Three ways to help your business run better, plus maintenance for what you already have up and running.",
+    "description": "Everything is custom: only what your business needs, without paying for features you never use.",
     "items": {
       "webs": {
         "title": "Custom websites",
         "problem": "Your current website doesn't explain what you offer clearly, or it loads too slowly.",
         "examples": {
           "one": "Clear, fast websites to present your services and make it easy for people to contact you.",
-          "two": "With React or WordPress, whichever fits your business best.",
-          "three": "Several years of freelance experience working with WordPress."
+          "two": "Copy and structure designed to get people to write or call.",
+          "three": "Ready for mobile and easy to find on Google."
         }
       },
       "management": {
@@ -51,7 +73,7 @@
         "examples": {
           "one": "Appointment bookings and schedule management.",
           "two": "Registrations and admin panels so you can see everything in one place.",
-          "three": "Task tracking, with a Java and Spring Boot backend and a React frontend."
+          "three": "Tasks, customers and payments tracked in one place."
         }
       },
       "automation": {
@@ -74,73 +96,18 @@
       }
     }
   },
-  "projects": {
-    "title": "Projects",
-    "description": "Recent work",
-    "techLabel": "Technologies used in {{name}}",
-    "featured": {
-      "badge": "Featured case study",
-      "problemTitle": "The problem",
-      "solutionTitle": "The solution",
-      "featuresTitle": "What it does",
-      "restTitle": "Other projects"
+  "caseStudy": {
+    "eyebrow": "Real project",
+    "title": "Slotlyfy: online booking for appointment businesses",
+    "description": "A platform I built for hair salons, beauty centres, therapists and physiotherapists. It is currently in its pilot phase.",
+    "benefits": {
+      "bookings": "Customers book on their own from a link or a QR code.",
+      "overlaps": "Two people can never take the same slot with the same professional.",
+      "team": "Each professional has their own schedule, services and holidays.",
+      "mobile": "It works on mobile with nothing to install."
     },
-    "links": {
-      "demo": "Live demo",
-      "backend": "Backend",
-      "code": "Code"
-    },
-    "slotlyfy": {
-      "problem": "Service businesses such as hair salons have to manage appointments, staff and schedules, and existing platforms are expensive for them.",
-      "solution": "Slotlyfy is a multi-business booking platform: each business gets its own public page and dashboard to organise services, staff, schedules and appointments.",
-      "features": {
-        "auth": "Sign-up and login with JWT and roles: customer, business owner and administrator.",
-        "ownership": "Each owner only manages their own business: services, staff, schedules and appointments.",
-        "availability": "Free-slot calculation based on each staff member's schedule and the service duration.",
-        "blocks": "Time blocks and manual appointment creation by the owner.",
-        "guest": "Guest bookings without needing to create an account.",
-        "publicPage": "Public page for each business with its own slug and QR code.",
-        "emails": "Booking confirmation emails.",
-        "performance": "Pagination and caching so lists respond quickly.",
-        "docs": "API documentation with Swagger/OpenAPI and request rate limiting.",
-        "migrations": "Database migrations with Flyway.",
-        "pwa": "PWA designed to be used on mobile."
-      },
-      "deploy": "Deployed on Render (backend), Neon (PostgreSQL database) and Vercel (frontend).",
-      "demoNotice": "The demo uses free servers; the first load can take up to a minute.",
-      "metricsTitle": "Metrics",
-      "metricsTodo": "TODO: add real project metrics here once available.",
-      "testimonialTitle": "Testimonial",
-      "testimonialTodo": "TODO: add a real testimonial from a business here once available."
-    },
-    "devrecipes": {
-      "description": "Full recipe management platform with JWT authentication. Users can register, log in, publish recipes and explore others'. Backend with Spring Boot, Spring Security, JPA/Hibernate and MySQL. Frontend with React and TypeScript. Deployed on Vercel and Railway."
-    },
-    "devmovies": {
-      "description": "Full stack movie platform. Backend with Spring Boot exposing its own REST endpoints that act as an intermediary between the frontend and the TMDB API. Frontend in React and TypeScript. Displays popular, top-rated, now playing and upcoming movies, plus search by title."
-    },
-    "tiendamusica": {
-      "description": "REST API for managing artists and albums, with a bidirectional Artist–Album relationship. Stack: Spring Boot, Spring Data JPA/Hibernate, MySQL, Bean Validation, global exception handling. Unit testing (Mockito) and integration testing (MockMvc). Dockerized with Docker Compose (app + MySQL)."
-    },
-    "gestorbiblioteca": {
-      "description": "REST API for managing authors, books and loans, with its own business rule: a book that is already on loan cannot be loaned again. Uses DTOs and mappers to separate the persistence layer from the API response. Unit testing with Mockito. Dockerized with Docker Compose (MySQL healthcheck)."
-    },
-    "spaceexplorer": {
-      "description": "Space exploration app consuming real NASA APIs (APOD, EPIC, NeoWs, Image Library). Custom hooks for data logic, loading and error handling. Unit tests for hooks with fetch mocking."
-    },
-    "taskflow": {
-      "description": "Task management application built with React and TypeScript. Includes simulated authentication with protected routes, full CRUD with inline editing, global state via Context API and custom hooks, task filtering by status and tests with Vitest and React Testing Library."
-    },
-    "appclima": {
-      "description": "Interactive web application showing real-time weather information. Built with React, Tailwind and TypeScript to practice reusable components and responsive design."
-    },
-    "medicinachina": {
-      "description": "Version developed in React and Tailwind of a project previously built in WordPress. The goal was to migrate the structure to a more flexible and modern environment, improving performance and customization."
-    }
-  },
-  "stack": {
-    "title": "Stack",
-    "description": "Tools I build with."
+    "demo": "Try the demo",
+    "imageAlt": "Booking page of a demo hair salon on Slotlyfy, showing its services and prices"
   },
   "process": {
     "eyebrow": "How I work",
@@ -166,15 +133,116 @@
   },
   "about": {
     "title": "About me",
-    "subtitle": "Fullstack web developer in Crevillente (Alicante)",
-    "description": "I'm Daniel Juan, a web developer from Crevillente (Alicante). I hold a Higher Degree in Web Application Development (DAW), did my internships at Iberlux and Girona Studio, and have spent several years working as a freelancer with WordPress. I'm now focused on building complete applications with Spring Boot and React.",
-    "meta": "Crevillente (Alicante) · I work remotely and with local businesses",
-    "skillsLabel": "Skills"
+    "subtitle": "You talk directly to the person building it",
+    "description": "I'm from Crevillente (Alicante), Spain, and I've worked as a freelance web developer since 2023. I hold a Higher Degree in Web Application Development and handle the whole project, from understanding what you need to getting it up and running.",
+    "link": "See my experience and projects"
+  },
+  "projects": {
+    "title": "Projects",
+    "description": "Projects and code",
+    "techLabel": "Technologies used in {{name}}",
+    "featured": {
+      "badge": "Featured case study",
+      "problemTitle": "The problem",
+      "solutionTitle": "The solution",
+      "featuresTitle": "What it does",
+      "restTitle": "Other projects"
+    },
+    "links": {
+      "demo": "Live demo",
+      "code": "Code"
+    },
+    "slotlyfy": {
+      "problem": "Appointment businesses need to coordinate staff, schedules and services without overlapping bookings.",
+      "solution": "Slotlyfy is a multi-business booking platform: each business gets its own public page and dashboard to organise services, staff, schedules and appointments.",
+      "features": {
+        "auth": "Sign-up and login with JWT and roles: customer, business owner and administrator.",
+        "ownership": "Each owner only manages their own business: services, staff, schedules and appointments.",
+        "availability": "Free-slot calculation based on each staff member's schedule and the service duration.",
+        "blocks": "Time blocks and manual appointment creation by the owner.",
+        "publicPage": "Public page for each business with its own slug and QR code.",
+        "emails": "Booking confirmation emails.",
+        "performance": "Pagination and caching so lists respond quickly.",
+        "docs": "API documentation with Swagger/OpenAPI and request rate limiting.",
+        "migrations": "Database migrations with Flyway.",
+        "pwa": "PWA designed to be used on mobile."
+      },
+      "deploy": "Deployed on Render (backend), Neon (PostgreSQL database) and Vercel (frontend)."
+    },
+    "devrecipes": {
+      "description": "Full recipe management platform with JWT authentication. Users can register, log in, publish recipes and explore others'. Backend with Spring Boot, Spring Security, JPA/Hibernate and MySQL. Frontend with React and TypeScript."
+    },
+    "devmovies": {
+      "description": "Full stack movie platform. Backend with Spring Boot exposing its own REST endpoints that act as an intermediary between the frontend and the TMDB API. Frontend in React and TypeScript. Displays popular, top-rated, now playing and upcoming movies, plus search by title."
+    },
+    "tiendamusica": {
+      "description": "REST API for managing artists and albums, with a bidirectional Artist–Album relationship. Stack: Spring Boot, Spring Data JPA/Hibernate, MySQL, Bean Validation, global exception handling. Unit testing (Mockito) and integration testing (MockMvc). Dockerized with Docker Compose (app + MySQL)."
+    },
+    "gestorbiblioteca": {
+      "description": "REST API for managing authors, books and loans, with its own business rule: a book that is already on loan cannot be loaned again. Uses DTOs and mappers to separate the persistence layer from the API response. Unit testing with Mockito. Dockerized with Docker Compose (MySQL healthcheck)."
+    },
+    "spaceexplorer": {
+      "description": "Space exploration app consuming real NASA APIs (APOD, EPIC, NeoWs, Image Library). Custom hooks for data logic, loading and error handling. Unit tests for hooks with fetch mocking."
+    },
+    "taskflow": {
+      "description": "Task management application built with React and TypeScript. Includes simulated authentication with protected routes, full CRUD with inline editing, global state via Context API and custom hooks, task filtering by status and tests with Vitest and React Testing Library."
+    },
+    "medicinachina": {
+      "description": "Version developed in React and Tailwind of a project previously built in WordPress. The goal was to migrate the structure to a more flexible and modern environment, improving performance and customization."
+    }
+  },
+  "stack": {
+    "title": "Stack",
+    "description": "Tools I build with.",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "testing": "Testing",
+      "tools": "Tools"
+    }
+  },
+  "experience": {
+    "eyebrow": "Background",
+    "title": "Experience and education",
+    "jobs": {
+      "title": "Experience",
+      "iberlux": {
+        "date": "March 2026 – June 2026",
+        "name": "Web developer intern, Iberlux",
+        "text": "Development with Vue.js, Nuxt and TypeScript, GraphQL APIs and Docker services. Maintenance of a corporate application and an internal issue tracking system."
+      },
+      "freelance": {
+        "date": "Since June 2023",
+        "name": "Freelance web developer",
+        "text": "Websites and landing pages for clients, from requirements to delivery."
+      },
+      "girona": {
+        "date": "May 2023",
+        "name": "Web developer intern, Girona Studio",
+        "text": "Landing pages and responsive components, basic SEO and hosting support."
+      }
+    },
+    "education": {
+      "title": "Education",
+      "daw": {
+        "date": "2024 – 2026",
+        "name": "Higher Degree in Web Application Development (DAW)",
+        "text": "Focused on Java, databases and web development."
+      },
+      "certificate": {
+        "date": "2023",
+        "name": "Professional Certificate IFCD0110",
+        "text": "Creating and publishing web pages."
+      },
+      "languages": {
+        "date": "Languages",
+        "name": "Native Spanish and Valencian",
+        "text": "English B1, working towards B2."
+      }
+    }
   },
   "contact": {
     "title": "Contact",
-    "heading": "Shall we talk?",
-    "text": "Do you run a business and need a website, a management app or help automating a task? Or are you looking for a junior developer for your team? Drop me a line and I'll be happy to reply.",
     "links": {
       "email": "Email me",
       "linkedin": "LinkedIn",

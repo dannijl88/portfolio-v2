@@ -20,41 +20,24 @@ import GitOriginal from "devicons-react/lib/icons/GitOriginal";
 import GithubOriginal from "devicons-react/lib/icons/GithubOriginal";
 import DockerOriginal from "devicons-react/lib/icons/DockerOriginal";
 import VitestOriginal from "devicons-react/lib/icons/VitestOriginal";
-import JetbrainsOriginal from "devicons-react/lib/icons/JetbrainsOriginal";
+import JestPlain from "devicons-react/lib/icons/JestPlain";
+import PostgresqlOriginal from "devicons-react/lib/icons/PostgresqlOriginal";
 import JunitOriginal from "devicons-react/lib/icons/JunitOriginal";
 import type { ComponentType, SVGProps } from "react";
 
 export const navItems: NavItem[] = [
-  { label: "nav.servicios", target: "servicios" },
-  { label: "nav.proyectos", target: "proyectos" },
-  { label: "nav.stack", target: "stack" },
-  { label: "nav.proceso", target: "proceso" },
-  { label: "nav.sobremi", target: "sobre-mi" },
-  { label: "nav.contacto", target: "contacto" },
+  { label: "nav.servicios", to: "/#servicios" },
+  { label: "nav.proyecto", to: "/#slotlyfy" },
+  { label: "nav.contacto", to: { hash: "#contacto" } },
 ];
 
-export const skills: string[] = [
-  "Java",
-  "Spring Boot",
-  "Spring Security",
-  "JWT",
-  "Hibernate",
-  "REST API",
-  "PostgreSQL",
-  "MySQL",
-  "WordPress",
-  "Swagger/OpenAPI",
-  "Docker",
-  "JUnit",
-  "Mockito",
-  "Git",
-  "React",
-  "TypeScript",
-];
+// Claves de i18n (experience.jobs.* y experience.education.*), según el CV.
+export const experienceKeys = ["iberlux", "freelance", "girona"] as const;
+export const educationKeys = ["daw", "certificate", "languages"] as const;
 
 export const stack = [
   {
-    category: "Frontend",
+    category: "frontend",
     items: [
       { name: "React", icon: "react" },
       { name: "TypeScript", icon: "typescript" },
@@ -65,24 +48,25 @@ export const stack = [
     ],
   },
   {
-    category: "Backend",
+    category: "backend",
     items: [
       { name: "Java", icon: "java" },
       { name: "Spring Boot", icon: "spring" },
+      { name: "PostgreSQL", icon: "postgresql" },
       { name: "MySQL", icon: "mysql" },
       { name: "Hibernate", icon: "hibernate" },
     ],
   },
   {
-    category: "Testing",
+    category: "testing",
     items: [
       { name: "Vitest", icon: "vitest" },
       { name: "Jest", icon: "jest" },
-      { name: "Junit", icon: "junit" },
+      { name: "JUnit", icon: "junit" },
     ],
   },
   {
-    category: "Herramientas",
+    category: "tools",
     items: [
       { name: "Git", icon: "git" },
       { name: "GitHub", icon: "github", invert: true },
@@ -108,7 +92,8 @@ export const iconMap: Record<
   docker: DockerOriginal,
   vitest: VitestOriginal,
   tailwind: TailwindcssOriginal,
-  jest: JetbrainsOriginal,
+  jest: JestPlain,
+  postgresql: PostgresqlOriginal,
   hibernate: HibernateOriginal,
   junit: JunitOriginal,
 };

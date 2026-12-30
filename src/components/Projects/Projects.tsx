@@ -5,7 +5,6 @@ import {
   slotlyfyLinks,
   slotlyfyStack,
 } from "../../data/projects";
-import { SHOW_TESTIMONIALS } from "../../data/site";
 import type { Project } from "../../types/portfolio";
 import "./Projects.css";
 
@@ -55,15 +54,6 @@ function FeaturedProject() {
             </a>
             <a
               className="projects__link"
-              href={slotlyfyLinks.backend}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {t("projects.links.backend")}
-              <ProjectLinkIcon type="demo" />
-            </a>
-            <a
-              className="projects__link"
               href={slotlyfyLinks.code}
               target="_blank"
               rel="noopener noreferrer"
@@ -72,7 +62,6 @@ function FeaturedProject() {
               <ProjectLinkIcon type="code" />
             </a>
           </div>
-          <p className="projects__notice">{t("projects.slotlyfy.demoNotice")}</p>
         </div>
       </header>
 
@@ -105,27 +94,6 @@ function FeaturedProject() {
 
       <p className="projects__deploy">{t("projects.slotlyfy.deploy")}</p>
 
-      {SHOW_TESTIMONIALS && (
-        <div className="projects__case-grid projects__case-grid--extra">
-          {/* TODO: Sustituir el texto de relleno por métricas reales del proyecto. */}
-          <div className="projects__case-block">
-            <h4 className="projects__case-title">
-              {t("projects.slotlyfy.metricsTitle")}
-            </h4>
-            <p className="projects__case-text">{t("projects.slotlyfy.metricsTodo")}</p>
-          </div>
-          {/* TODO: Sustituir el texto de relleno por un testimonio real de un negocio. */}
-          <div className="projects__case-block">
-            <h4 className="projects__case-title">
-              {t("projects.slotlyfy.testimonialTitle")}
-            </h4>
-            <p className="projects__case-text">
-              {t("projects.slotlyfy.testimonialTodo")}
-            </p>
-          </div>
-        </div>
-      )}
-
       <div className="projects__featured-footer">
         <ul
           className="projects__tags"
@@ -144,14 +112,13 @@ function FeaturedProject() {
 
 function ProjectCard({ project }: { project: Project }) {
   const { t } = useTranslation();
-  const showDemo = project.demo !== project.code;
 
   return (
     <article className="projects__card">
       <header className="projects__card-header">
         <h3 className="projects__card-title">{project.name}</h3>
         <div className="projects__links">
-          {showDemo && (
+          {project.demo && (
             <a
               className="projects__link"
               href={project.demo}
