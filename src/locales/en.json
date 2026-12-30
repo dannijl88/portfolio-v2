@@ -6,7 +6,7 @@
   "nav": {
     "ariaLabel": "Main navigation",
     "servicios": "Services",
-    "proyecto": "Slotlyfy",
+    "proyecto": "Work",
     "contacto": "Contact",
     "perfil": "Profile"
   },
@@ -97,17 +97,31 @@
     }
   },
   "caseStudy": {
-    "eyebrow": "Real project",
-    "title": "Slotlyfy: online booking for appointment businesses",
-    "description": "A platform I built for hair salons, beauty centres, therapists and physiotherapists. It is currently in its pilot phase.",
-    "benefits": {
-      "bookings": "Customers book on their own from a link or a QR code.",
-      "overlaps": "Two people can never take the same slot with the same professional.",
-      "team": "Each professional has their own schedule, services and holidays.",
-      "mobile": "It works on mobile with nothing to install."
+    "slotlyfy": {
+      "eyebrow": "Real project",
+      "title": "Slotlyfy: online booking for appointment businesses",
+      "description": "A platform I built for hair salons, beauty centres, therapists and physiotherapists. It is currently in its pilot phase.",
+      "benefits": {
+        "bookings": "Customers book on their own from a link or a QR code.",
+        "overlaps": "Two people can never take the same slot with the same professional.",
+        "team": "Each professional has their own schedule, services and holidays.",
+        "mobile": "It works on mobile with nothing to install."
+      },
+      "imageAlt": "Booking page of a demo hair salon on Slotlyfy, showing its services and prices",
+      "link": "Try the demo"
     },
-    "demo": "Try the demo",
-    "imageAlt": "Booking page of a demo hair salon on Slotlyfy, showing its services and prices"
+    "codelen": {
+      "eyebrow": "Real client",
+      "title": "Codelen: a website for a packaging manufacturer",
+      "description": "Corporate website for a company with over 20 years' experience making sustainable packaging.",
+      "benefits": {
+        "quote": "Customers request a quote on the website and attach their designs.",
+        "catalogue": "The catalogue is one click away from the home page.",
+        "training": "It included training so the team can update the content."
+      },
+      "link": "Visit the website",
+      "imageAlt": "Home page of the Codelen website, with the slogan “Envases que abrazan el producto”"
+    }
   },
   "process": {
     "eyebrow": "How I work",
@@ -188,7 +202,7 @@
       "description": "Task management application built with React and TypeScript. Includes simulated authentication with protected routes, full CRUD with inline editing, global state via Context API and custom hooks, task filtering by status and tests with Vitest and React Testing Library."
     },
     "medicinachina": {
-      "description": "Version developed in React and Tailwind of a project previously built in WordPress. The goal was to migrate the structure to a more flexible and modern environment, improving performance and customization."
+      "description": "Website about traditional Chinese medicine built with React and Tailwind."
     }
   },
   "stack": {

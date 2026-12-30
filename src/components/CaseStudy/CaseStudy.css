@@ -45,6 +45,16 @@
   border-radius: 8px;
 }
 
+@media (min-width: 801px) {
+  .case-study--reversed .case-study__inner {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  }
+
+  .case-study--reversed .case-study__image {
+    order: -1;
+  }
+}
+
 @media (max-width: 800px) {
   .case-study__inner {
     grid-template-columns: minmax(0, 1fr);

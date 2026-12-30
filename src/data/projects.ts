@@ -1,4 +1,4 @@
-import type { Project } from "../types/portfolio";
+import type { CaseStudyItem, Project } from "../types/portfolio";
 
 // El repo y el despliegue conservan el nombre original del proyecto (bookit).
 export const slotlyfyLinks = {
@@ -6,13 +6,21 @@ export const slotlyfyLinks = {
   code: "https://github.com/dannijl88/bookit",
 };
 
-// Portada: qué gana el negocio (caseStudy.benefits.*).
-export const slotlyfyBenefitKeys = [
-  "bookings",
-  "overlaps",
-  "team",
-  "mobile",
-] as const;
+// Portada: trabajos explicados para negocios, sin tecnicismos.
+export const caseStudies: CaseStudyItem[] = [
+  {
+    id: "slotlyfy",
+    url: slotlyfyLinks.demo,
+    benefitKeys: ["bookings", "overlaps", "team", "mobile"],
+    image: { src: "/slotlyfy-demo.jpg", width: 1200, height: 800 },
+  },
+  {
+    id: "codelen",
+    url: "https://codelen.es",
+    benefitKeys: ["quote", "catalogue", "training"],
+    image: { src: "/codelen.jpg", width: 1280, height: 853 },
+  },
+];
 
 export const slotlyfyStack: string[] = [
   "Java 25",

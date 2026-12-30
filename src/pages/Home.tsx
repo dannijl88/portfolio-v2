@@ -6,6 +6,7 @@ import { Contact } from "../components/Contact/Contact";
 import { Hero } from "../components/Hero/Hero";
 import { Process } from "../components/Process/Process";
 import { Services } from "../components/Services/Services";
+import { caseStudies } from "../data/projects";
 import { PROFILE_PATH } from "../data/site";
 
 // Portada: habla solo a negocios que necesitan una web o una app.
@@ -33,7 +34,9 @@ export function Home() {
         </a>
       </Hero>
       <Services />
-      <CaseStudy />
+      {caseStudies.map((item, index) => (
+        <CaseStudy key={item.id} item={item} reversed={index % 2 === 1} />
+      ))}
       <Process />
       <About />
       <Contact page="home" />

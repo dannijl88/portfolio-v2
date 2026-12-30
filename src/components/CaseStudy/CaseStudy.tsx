@@ -1,45 +1,54 @@
 import { useTranslation } from "react-i18next";
-import { slotlyfyBenefitKeys, slotlyfyLinks } from "../../data/projects";
+import type { CaseStudyItem } from "../../types/portfolio";
 import "./CaseStudy.css";
 
-export function CaseStudy() {
+interface CaseStudyProps {
+  item: CaseStudyItem;
+  /** Pone la imagen a la izquierda en escritorio. */
+  reversed?: boolean;
+}
+
+export function CaseStudy({ item, reversed = false }: CaseStudyProps) {
   const { t } = useTranslation();
+  const titleId = `${item.id}-title`;
 
   return (
     <section
-      className="case-study section"
-      id="slotlyfy"
-      aria-labelledby="case-study-title"
+      className={`case-study section${reversed ? " case-study--reversed" : ""}`}
+      id={item.id}
+      aria-labelledby={titleId}
     >
       <div className="case-study__inner section__inner">
         <div className="case-study__content">
-          <p className="section__eyebrow">{t("caseStudy.eyebrow")}</p>
-          <h2 className="section__title" id="case-study-title">
-            {t("caseStudy.title")}
+          <p className="section__eyebrow">{t(`caseStudy.${item.id}.eyebrow`)}</p>
+          <h2 className="section__title" id={titleId}>
+            {t(`caseStudy.${item.id}.title`)}
           </h2>
-          <p className="section__text">{t("caseStudy.description")}</p>
+          <p className="section__text">
+            {t(`caseStudy.${item.id}.description`)}
+          </p>
           <ul className="case-study__benefits">
-            {slotlyfyBenefitKeys.map((key) => (
+            {item.benefitKeys.map((key) => (
               <li className="case-study__benefit" key={key}>
-                {t(`caseStudy.benefits.${key}`)}
+                {t(`caseStudy.${item.id}.benefits.${key}`)}
               </li>
             ))}
           </ul>
           <a
             className="case-study__link"
-            href={slotlyfyLinks.demo}
+            href={item.url}
             target="_blank"
             rel="noopener noreferrer"
           >
-            {t("caseStudy.demo")}
+            {t(`caseStudy.${item.id}.link`)}
           </a>
         </div>
         <img
           className="case-study__image"
-          src="/slotlyfy-demo.jpg"
-          alt={t("caseStudy.imageAlt")}
-          width={1200}
-          height={800}
+          src={item.image.src}
+          alt={t(`caseStudy.${item.id}.imageAlt`)}
+          width={item.image.width}
+          height={item.image.height}
           loading="lazy"
         />
       </div>

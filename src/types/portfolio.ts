@@ -14,6 +14,14 @@ export interface Project {
   code: string;
 }
 
+/** Los textos están en i18n, en caseStudy.<id>.*. */
+export interface CaseStudyItem {
+  id: string;
+  url: string;
+  benefitKeys: string[];
+  image: { src: string; width: number; height: number };
+}
+
 export interface ContactLink {
   labelKey: string;
   href: string;

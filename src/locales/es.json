@@ -6,7 +6,7 @@
   "nav": {
     "ariaLabel": "Navegación principal",
     "servicios": "Servicios",
-    "proyecto": "Slotlyfy",
+    "proyecto": "Trabajos",
     "contacto": "Contacto",
     "perfil": "Perfil"
   },
@@ -97,17 +97,31 @@
     }
   },
   "caseStudy": {
-    "eyebrow": "Proyecto real",
-    "title": "Slotlyfy: reservas online para negocios con cita",
-    "description": "Una plataforma que he desarrollado para peluquerías, centros de estética, terapias y fisioterapia. Está en fase piloto.",
-    "benefits": {
-      "bookings": "Los clientes reservan solos desde un enlace o un código QR.",
-      "overlaps": "Dos personas no pueden quedarse con la misma hora del mismo profesional.",
-      "team": "Cada profesional tiene su horario, sus servicios y sus vacaciones.",
-      "mobile": "Se usa desde el móvil, sin instalar nada."
+    "slotlyfy": {
+      "eyebrow": "Proyecto real",
+      "title": "Slotlyfy: reservas online para negocios con cita",
+      "description": "Una plataforma que he desarrollado para peluquerías, centros de estética, terapias y fisioterapia. Está en fase piloto.",
+      "benefits": {
+        "bookings": "Los clientes reservan solos desde un enlace o un código QR.",
+        "overlaps": "Dos personas no pueden quedarse con la misma hora del mismo profesional.",
+        "team": "Cada profesional tiene su horario, sus servicios y sus vacaciones.",
+        "mobile": "Se usa desde el móvil, sin instalar nada."
+      },
+      "imageAlt": "Página de reservas de una peluquería de demostración en Slotlyfy, con sus servicios y precios",
+      "link": "Probar la demo"
     },
-    "demo": "Probar la demo",
-    "imageAlt": "Página de reservas de una peluquería de demostración en Slotlyfy, con sus servicios y precios"
+    "codelen": {
+      "eyebrow": "Cliente real",
+      "title": "Codelen: la web de un fabricante de envases",
+      "description": "Web corporativa para una empresa con más de 20 años fabricando envases y packaging sostenible.",
+      "benefits": {
+        "quote": "Los clientes piden presupuesto desde la web y adjuntan sus diseños.",
+        "catalogue": "El catálogo se descarga con un clic desde la portada.",
+        "training": "Incluyó formación para que el equipo actualice los contenidos."
+      },
+      "link": "Ver la web",
+      "imageAlt": "Portada de la web de Codelen, con el lema «Envases que abrazan el producto»"
+    }
   },
   "process": {
     "eyebrow": "Cómo trabajo",
@@ -188,7 +202,7 @@
       "description": "Aplicación de gestión de tareas desarrollada con React y TypeScript. Incluye autenticación simulada con rutas protegidas, CRUD completo con edición inline, estado global mediante Context API y hooks personalizados, filtrado de tareas por estado y tests con Vitest y React Testing Library."
     },
     "medicinachina": {
-      "description": "Versión desarrollada en React y Tailwind de un proyecto previamente hecho en WordPress. El objetivo fue trasladar la estructura a un entorno más flexible y moderno, mejorando rendimiento y personalización."
+      "description": "Web sobre medicina tradicional china hecha con React y Tailwind."
     }
   },
   "stack": {
